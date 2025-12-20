@@ -46,16 +46,16 @@ The SPL validates every SecureNet configuration under realistic conditions befor
 ### Lab Topology
 
 ```
-┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
+┌─────────────────┐      ┌─────────────────┐     ┌─────────────────┐
 │  Client Vault   │────▶│ Vault Under Test│────▶│  Server Vault   │
-│  (Traffic Gen)  │     │   (OPNsense)    │     │  (Endpoints)    │
-└─────────────────┘     └─────────────────┘     └─────────────────┘
-                               │
-                               ▼
-                        ┌─────────────────┐
-                        │ Management Vault│
-                        │ (Data Collection)│
-                        └─────────────────┘
+│  (Traffic Gen)  │      │   (OPNsense)    │     │  (Endpoints)    │
+└─────────────────┘      └─────────────────┘     └─────────────────┘
+                                │
+                                ▼
+                         ┌─────────────────┐
+                         │ Management Vault│
+                         │ (Data Collection)│
+                         └─────────────────┘
 ```
 
 ### Testing Modes
@@ -153,7 +153,7 @@ Every SecureNet configuration passes through SPL:
 | Device | CPU | RAM | NICs | Purpose |
 |--------|-----|-----|------|---------|
 | Protectli V1410 | Intel N5105 | 8GB DDR4 | 4x i226-V 2.5G | Entry-level |
-| Protectli VP2430 | Intel N150 | 16GB DDR4 | 4x i226-V 2.5G | Performance |
+| Protectli VP2430 | Intel N150 | 16GB DDR5 | 4x i226-V 2.5G | Performance |
 
 ---
 
@@ -161,7 +161,7 @@ Every SecureNet configuration passes through SPL:
 
 | SPL Version | SecureNet Version | OPNsense | Date |
 |-------------|-------------------|----------|------|
-| v1.0 | v1.0 | 25.7.x | January 2026 |
+| v1.0 | v1.0 | 25.7.x | October 2025 |
 
 See [Releases](https://github.com/opensourcesecurity-inc/spl/releases) for all test data packages.
 
