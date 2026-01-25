@@ -101,7 +101,6 @@ spl/
     └── (Coming soon - performance visualizations)
 ```
 
-> ⚠️ **Coming Soon:** Test data and additional scripts will be published prior to launch (January 27, 2025).
 
 ---
 
