@@ -71,7 +71,6 @@ The SPL validates every SecureNet configuration under realistic conditions befor
 - HTTPS browsing
 - FTP file transfers
 - UDP streaming
-- DNS queries
 
 ---
 
@@ -102,7 +101,6 @@ spl/
     └── performance-comparison.png
 ```
 
-> ⚠️ **Coming Soon:** Test data and scripts will be published prior to launch (January 27, 2026). README structure shown above reflects planned organization.
 
 ---
 
